@@ -63,6 +63,21 @@ LinguaSave/
 4. Una volta scaricato, **estrai** il contenuto: tasto destro sul file ZIP → **Estrai tutto…**
 5. Apri la cartella estratta e fai doppio clic su **`LinguaSave.exe`**.
 
+### 🛡️ Nota sull'antivirus
+ 
+Se sul computer è attivo un **antivirus** (ad esempio Windows Defender, Avast, AVG, ecc.), potrebbe **bloccare o mettere in quarantena** `LinguaSave.exe`, perché è un programma non firmato digitalmente. Per usarlo correttamente è necessario **escludere la cartella del progetto dalla scansione dell'antivirus**, altrimenti il programma verrà bloccato.
+ 
+Esempio con **Windows Defender (Sicurezza di Windows)**:
+ 
+1. Apri **Sicurezza di Windows → Protezione da virus e minacce**.
+2. Clicca su **Gestisci impostazioni** (sotto *Impostazioni di Protezione da virus e minacce*).
+3. Scorri fino a **Esclusioni** e clicca su **Aggiungi o rimuovi esclusioni**.
+4. Clicca su **Aggiungi un'esclusione → Cartella** e seleziona la cartella di LinguaSave.
+ 
+Se l'antivirus ha già messo il file in quarantena, ripristinalo dalla cronologia delle minacce oppure scarica di nuovo il progetto dopo aver impostato l'esclusione.
+ 
+> ⚠️ Escludi la cartella **solo se hai scaricato il progetto dal repository ufficiale** o da una persona di cui ti fidi.
+
 ---
 
 ## ▶️ Come usare il programma
